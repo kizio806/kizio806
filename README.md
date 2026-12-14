@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Kizio806
 
-### Java, TypeScript & Go Developer building open-source software and Minecraft ecosystems
+### Java, TypeScript, Rust & Go Developer building open-source software and Minecraft ecosystems
 
-Building **Minecraft software, backend systems and infrastructure projects** with a focus on clean architecture, automation and maintainable solutions.
+Building **Minecraft software, desktop applications, backend systems and infrastructure projects** with a focus on clean architecture, automation and maintainable solutions.
 
 <br/>
 
@@ -27,9 +27,9 @@ Building **Minecraft software, backend systems and infrastructure projects** wit
 
 ## 👨‍💻 About Me
 
-I'm a **Java, TypeScript and Go developer** focused on building reliable software, backend systems, and open-source projects.
+I'm a **Java, TypeScript, Rust and Go developer** focused on building reliable software, desktop applications, backend systems, and open-source projects.
 
-My main area is the **Minecraft ecosystem**, where I develop cross-loader mods, high-performance server plugins, and infrastructure tooling. Alongside Minecraft development, I build full-stack TypeScript backend services, Discord bots, and automated deployment systems.
+My main area is the **Minecraft ecosystem**, where I develop cross-loader mods, high-performance server plugins, and infrastructure tooling. Alongside Minecraft development, I build local-first **Rust + Tauri + TypeScript** desktop applications, full-stack TypeScript backend services, Discord bots, and automated deployment systems.
 
 I focus on:
 - clean and modular architecture (Hexagonal, Ports & Adapters, Domain-Driven Design)
@@ -127,6 +127,17 @@ Modular equipment progression engine for Minecraft SMP servers controlling tier 
 
 <td width="33%" valign="top">
 
+### [DJ Content Studio](https://github.com/kizio806/dj-content-studio)
+
+`Rust` `Tauri 2` `React 19` `TypeScript` `SQLite` `FFmpeg`
+
+Open-source, local-first desktop studio for automated vertical DJ video production with millisecond audio synchronization.
+
+**Highlights:**
+- Hexagonal 19-crate Rust workspace with Specta-generated TypeScript contracts
+- FFmpeg/FFprobe render pipeline, SVG/PNG overlay composition, and crash recovery
+- Cross-platform Linux, Windows, and macOS builds with native WebDriver E2E
+
 </td>
 
 </tr>
@@ -145,6 +156,7 @@ Modular equipment progression engine for Minecraft SMP servers controlling tier 
 
 <code>Java</code>
 <code>TypeScript</code>
+<code>Rust</code>
 <code>JavaScript</code>
 <code>Go</code>
 <code>SQL</code>
@@ -157,6 +169,7 @@ Modular equipment progression engine for Minecraft SMP servers controlling tier 
 <h3>🎨 Frontend</h3>
 
 <code>React</code>
+<code>Tauri</code>
 <code>Vite</code>
 <code>Tailwind CSS</code>
 <code>HTML</code>
@@ -236,6 +249,8 @@ Modular equipment progression engine for Minecraft SMP servers controlling tier 
 <code>JUnit</code>
 <code>Mockito</code>
 <code>Vitest</code>
+<code>proptest</code>
+<code>WebdriverIO</code>
 
 </td>
 
@@ -262,10 +277,11 @@ Modular equipment progression engine for Minecraft SMP servers controlling tier 
 
 <code>Git</code>
 <code>GitHub</code>
-<code>IntelliJ IDEA</code>
-<code>VS Code</code>
+<code>Cargo</code>
 <code>pnpm</code>
 <code>Turborepo</code>
+<code>IntelliJ IDEA</code>
+<code>VS Code</code>
 
 </td>
 
