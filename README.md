@@ -303,16 +303,36 @@ Open-source, local-first desktop studio for automated vertical DJ video producti
 
 <br/>
 
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kizio806&show_icons=true&theme=github_dark&hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=kizio806&show_icons=true&theme=default&hide_border=true">
-  <img alt="Kizio806 GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=kizio806&show_icons=true&theme=default&hide_border=true" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api?username=kizio806&show_icons=true&theme=github_dark&hide_border=true&cache_seconds=21600"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-stats.vercel.app/api?username=kizio806&show_icons=true&theme=default&hide_border=true&cache_seconds=21600"
+  />
+  <img
+    alt="Kizio806 GitHub Stats"
+    src="https://github-readme-stats.vercel.app/api?username=kizio806&show_icons=true&theme=default&hide_border=true&cache_seconds=21600"
+  />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kizio806&layout=compact&theme=github_dark&hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kizio806&layout=compact&theme=default&hide_border=true">
-  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kizio806&layout=compact&theme=default&hide_border=true" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kizio806&layout=compact&theme=github_dark&hide_border=true&cache_seconds=21600"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kizio806&layout=compact&theme=default&hide_border=true&cache_seconds=21600"
+  />
+  <img
+    alt="Top Languages"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kizio806&layout=compact&theme=default&hide_border=true&cache_seconds=21600"
+  />
 </picture>
+
 
 </div>
 
